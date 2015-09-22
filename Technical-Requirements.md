@@ -1,5 +1,3 @@
-# Technical Requirements
-
 ## Design
 The site must follow responsive web design principles, utilizing at least four breakpoints to resize responsively for desktops (minimum 940px), tablets (min 768px), phablets/small tablets (412px), and smaller mobile device screens (320px). The design should be built mobile-first and must perform uniformly across both desktop and mobile versions of Chrome, Firefox, Safari, IE11, and MS Edge.
 
