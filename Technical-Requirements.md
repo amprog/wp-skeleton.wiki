@@ -26,12 +26,15 @@ CAP will provide a comprehensive plugin library to support a wide array of funct
 - [Splash Screens][overlay]
 - [Podcasts][podcasts]
 - [Short URLs][shorturls]
+
 You can make life easy by starting from our [wp-skeleton repo][skeleton].
+
 **Additional plugins must be approved by CAP developers. We also welcome pull requests!**
 
 ### Code Standards
 CAP developers will review and sign-off on code to ensure it adheres to well-established standards for adaptability, portability, and resiliency. The site must be developed in keeping with standard [Codex guidelines for theme development][theme], favoring [core WordPress functionality][core], including [navigation menus][nav], [sidebars][sidebars], and [widgets][widgets] rather than third-party plugins.
 - No code may modify core WordPress files except through the use of [hooks and actions][hooks]; all code must integrate with the CAP plugin library with no namespace conflicts or JavaScript errors.
+- Non-core functions should be enclosed in an if-exists which degrades gracefully.
 - Code must be documented [in-line][documentation]. Custom code must make use of the guidelines for [Site Design &amp; Layout][design] and language-specific best practices: [PHP][php]; [JS][js]; [HTML][html]; [CSS][css]. Stylesheets and scripts must be [enqueued][enqueue] properly.
 - [Template tags][temptags] should be used wherever possible and templates must fit in the [template hierarchy][hierarchy].
 - Standard [post types][types] should be used with [post formats][formats] for customization; **custom post types must be approved by CAP developers**.
