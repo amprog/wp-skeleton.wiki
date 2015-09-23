@@ -2,7 +2,7 @@
 The site must follow responsive web design principles, utilizing at least four breakpoints to resize responsively for desktops (min 940px), tablets (min 768px), phablets/small tablets (min 412px), and smaller mobile device screens (min 320px). The design should be built mobile-first and must perform uniformly across both desktop and mobile versions of Chrome, Firefox, Safari, IE11, and MS Edge.
 
 ### Hosting
-CAP’s web properties run on a multi-node cluster with the latest version of Amazon Linux, served by Nginx and PHP-FPM, cached with CloudFront and Redis. The site redesign should be entirely server agnostic and should not require Apache or any other particular server software. Because of this multi-node configuration, files cannot be stored or edited locally; any kind of state management, configuration settings, or storage must take place in the database. Images are pushed from the WordPress media library to S3 and removed from the server.
+CAP’s web properties run on a multi-node cluster with the latest version of Amazon Linux, served by Nginx and PHP-FPM, cached with CloudFront and Redis. Code should be entirely server agnostic and should not require Apache or any other particular server software. Because of this multi-node configuration, files cannot be stored or edited locally; any kind of state management, configuration settings, or storage must take place in the database. Images are pushed from the WordPress media library to S3 and removed from the server.
 We host our code on [GitHub](https://github.com/amprog). Contractors will collaborate with us in those repositories and must be familiar with Git.
 
 ### Plugins
