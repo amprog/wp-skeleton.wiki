@@ -7,80 +7,81 @@ We host our code on [GitHub][0]. Contractors will collaborate with us in those r
 
 ### Plugins
 CAP will provide a comprehensive plugin library to support a wide array of functions:
-- [Facebook Comments][1]
-- [Advanced Custom Fields Pro][2]
-- [Gravity Forms][3]
-- [Related content sections][4]
-- [Author taxon, bio pages, and post bylines][5]
-- [Image captioning and credits][6]
-- [Footnotes][7]
-- [Rich media content blocks for use in posts][8]
-- [Shortcode handling][9]
-- [Optimized image uploads][10]
-- [Social media integrations for sharing images and text on Facebook and Twitter][11]
-- [SEO optimization][12]
-- [AWS CloudFront CDN and S3 integration][13]
-- [Email through AWS SES][14]
-- [Redis object caching][15]
-- [Popups][16]
-- [Splash Screens][17]
-- [Podcasts][18]
-- [Short URLs][19]
-
+- [Facebook Comments][comments]
+- [Advanced Custom Fields Pro][acf]
+- [Gravity Forms][gravity]
+- [Related content sections][related]
+- [Author taxon, bio pages, and post bylines][bylines]
+- [Image captioning and credits][imagebox]
+- [Footnotes][footnotes]
+- [Rich media content blocks for use in posts][contentblocks]
+- [Shortcode handling][shortcodes]
+- [Optimized image uploads][ewww]
+- [Social media integrations for sharing images and text on Facebook and Twitter][highlighter]
+- [SEO optimization][seo]
+- [AWS CloudFront CDN and S3 integration][aws]
+- [Email through AWS SES][email]
+- [Redis object caching][redis]
+- [Popups][toaster]
+- [Splash Screens][overlay]
+- [Podcasts][podcasts]
+- [Short URLs][shorturls]
+You can make life easy by starting from our [wp-skeleton repo][skeleton].
 **Additional plugins must be approved by CAP developers. We also welcome pull requests!**
 
 ### Code Standards
-CAP developers will review and sign-off on code to ensure it adheres to well-established standards for adaptability, portability, and resiliency. The site must be developed in keeping with standard [Codex guidelines for theme development][20], favoring [core WordPress functionality][21], including [navigation menus][22], [sidebars][23], and [widgets][24] rather than third-party plugins.
-- No code may modify core WordPress files except through the use of [hooks and actions][25]; all code must integrate with the CAP plugin library with no namespace conflicts or JavaScript errors.
-- Code must be documented [in-line][26]. Custom code must make use of the guidelines for [Site Design &amp; Layout][27] and language-specific best practices: [PHP][28]; [JS][29]; [HTML][30]; [CSS][31]. Stylesheets and scripts must be [enqueued][32] properly.
-- [Template tags][33] should be used wherever possible and templates must fit in the [template hierarchy][34].
-- Standard [post types][35] should be used with [post formats][36] for customization; **custom post types must be approved by CAP developers**.
-- Post organization should adhere to [standard taxonomies][37] plus the Person taxonomy implemented by the CAP Bylines Plugin. Custom taxonomies should be preferred over custom fields in postmeta.
+CAP developers will review and sign-off on code to ensure it adheres to well-established standards for adaptability, portability, and resiliency. The site must be developed in keeping with standard [Codex guidelines for theme development][theme], favoring [core WordPress functionality][core], including [navigation menus][nav], [sidebars][sidebars], and [widgets][widgets] rather than third-party plugins.
+- No code may modify core WordPress files except through the use of [hooks and actions][hooks]; all code must integrate with the CAP plugin library with no namespace conflicts or JavaScript errors.
+- Code must be documented [in-line][documentation]. Custom code must make use of the guidelines for [Site Design &amp; Layout][design] and language-specific best practices: [PHP][php]; [JS][js]; [HTML][html]; [CSS][css]. Stylesheets and scripts must be [enqueued][enqueue] properly.
+- [Template tags][temptags] should be used wherever possible and templates must fit in the [template hierarchy][hierarchy].
+- Standard [post types][types] should be used with [post formats][formats] for customization; **custom post types must be approved by CAP developers**.
+- Post organization should adhere to [standard taxonomies][taxonomies] plus the Person taxonomy implemented by the CAP Bylines Plugin. Custom taxonomies should be preferred over custom fields in postmeta.
 - Create stylesheets with [Sass][38], optionally augmented with [Bootstrap 4][39], [Bourbon][40], and/or [Neat][41], and compile them with [Grunt][42] or [Gulp][43]. **We do not support any other preprocessors or frameworks.**
 - [Editor-style.css][44] should be implemented, at minimum, to replicate front-end typographic styling.
 
-[0]:https://github.com/amprog
-[1]:https://developers.facebook.com/docs/plugins/comments
-[2]:http://www.advancedcustomfields.com/pro/
-[3]:http://www.gravityforms.com/
-[4]:https://www.relatedpostsforwp.com/
-[5]:https://github.com/amprog/cap-byline
-[6]:https://github.com/amprog/cap-image-box
-[7]:https://wordpress.org/plugins/fd-footnotes/
-[8]:https://github.com/amprog/cap-content-blocks
-[9]:https://wordpress.org/plugins/shortcode-ui/
-[10]:https://wordpress.org/plugins/ewww-image-optimizer/
-[11]:https://github.com/amprog/cap-social-highlighter
-[12]:https://wordpress.org/plugins/wordpress-seo/
-[13]:https://wordpress.org/plugins/amazon-s3-and-cloudfront/
-[14]:https://wordpress.org/plugins/wp-ses/
-[15]:https://github.com/tillkruss/Redis-Object-Cache
-[16]:https://github.com/amprog/cap-toaster
-[17]:https://github.com/amprog/cap-overlay
-[18]:https://github.com/amprog/cap-podcaster
-[19]:https://github.com/amprog/cap-short-urls
-[20]:https://codex.wordpress.org/Theme_Development
-[21]:https://developer.wordpress.org/themes/functionality/
-[22]:https://developer.wordpress.org/themes/functionality/navigation-menus/
-[23]:https://developer.wordpress.org/themes/functionality/sidebars/
-[24]:https://developer.wordpress.org/themes/functionality/widgets/
-[25]:https://developer.wordpress.org/plugins/hooks/
-[26]:https://make.wordpress.org/core/handbook/best-practices/inline-documentation-standards/
-[27]:https://codex.wordpress.org/Site_Design_and_Layout#Theme_Design
-[28]:https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/
-[29]:https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/
-[30]:https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/
-[31]:https://make.wordpress.org/core/handbook/best-practices/coding-standards/css/
-[32]:https://developer.wordpress.org/themes/basics/including-css-javascript/
-[33]:https://developer.wordpress.org/themes/basics/template-tags/
-[34]:https://developer.wordpress.org/themes/basics/template-hierarchy/
-[35]:https://developer.wordpress.org/themes/basics/post-types/
-[36]:https://developer.wordpress.org/themes/functionality/post-formats/
-[37]:https://developer.wordpress.org/themes/basics/categories-tags-custom-taxonomies/
-[38]:http://sass-lang.com/
-[39]:http://v4-alpha.getbootstrap.com/
-[40]:http://bourbon.io/
-[41]:http://neat.bourbon.io/
-[42]:http://gruntjs.com/
-[43]:http://gulpjs.com/
-[44]:https://codex.wordpress.org/Editor_Style
+[amprog]:https://github.com/amprog
+[comments]:https://developers.facebook.com/docs/plugins/comments
+[acf]:http://www.advancedcustomfields.com/pro/
+[gravity]:http://www.gravityforms.com/
+[related]:https://www.relatedpostsforwp.com/
+[bylines]:https://github.com/amprog/cap-byline
+[imagebox]:https://github.com/amprog/cap-image-box
+[footnotes]:https://wordpress.org/plugins/fd-footnotes/
+[contentblocks]:https://github.com/amprog/cap-content-blocks
+[shortcodes]:https://wordpress.org/plugins/shortcode-ui/
+[ewww]:https://wordpress.org/plugins/ewww-image-optimizer/
+[highlighter]:https://github.com/amprog/cap-social-highlighter
+[seo]:https://wordpress.org/plugins/wordpress-seo/
+[aws]:https://wordpress.org/plugins/amazon-s3-and-cloudfront/
+[email]:https://wordpress.org/plugins/wp-ses/
+[redis]:https://github.com/tillkruss/Redis-Object-Cache
+[toaster]:https://github.com/amprog/cap-toaster
+[overlay]:https://github.com/amprog/cap-overlay
+[podcasts]:https://github.com/amprog/cap-podcaster
+[shorturls]:https://github.com/amprog/cap-short-urls
+[skeleton]:https://github.com/amprog/wp-skeleton
+[theme]:https://codex.wordpress.org/Theme_Development
+[core]:https://developer.wordpress.org/themes/functionality/
+[nav]:https://developer.wordpress.org/themes/functionality/navigation-menus/
+[sidebars]:https://developer.wordpress.org/themes/functionality/sidebars/
+[widgets]:https://developer.wordpress.org/themes/functionality/widgets/
+[hooks]:https://developer.wordpress.org/plugins/hooks/
+[documentation]:https://make.wordpress.org/core/handbook/best-practices/inline-documentation-standards/
+[design]:https://codex.wordpress.org/Site_Design_and_Layout#Theme_Design
+[php]:https://make.wordpress.org/core/handbook/best-practices/coding-standards/php/
+[js]:https://make.wordpress.org/core/handbook/best-practices/coding-standards/javascript/
+[html]:https://make.wordpress.org/core/handbook/best-practices/coding-standards/html/
+[css]:https://make.wordpress.org/core/handbook/best-practices/coding-standards/css/
+[enqueue]:https://developer.wordpress.org/themes/basics/including-css-javascript/
+[temptags]:https://developer.wordpress.org/themes/basics/template-tags/
+[hierarchy]:https://developer.wordpress.org/themes/basics/template-hierarchy/
+[types]:https://developer.wordpress.org/themes/basics/post-types/
+[formats]:https://developer.wordpress.org/themes/functionality/post-formats/
+[taxonomies]:https://developer.wordpress.org/themes/basics/categories-tags-custom-taxonomies/
+[sass]:http://sass-lang.com/
+[bootstrap]:http://v4-alpha.getbootstrap.com/
+[bourbon]:http://bourbon.io/
+[neat]:http://neat.bourbon.io/
+[grunt]:http://gruntjs.com/
+[gulp]:http://gulpjs.com/
+[editor]:https://codex.wordpress.org/Editor_Style
