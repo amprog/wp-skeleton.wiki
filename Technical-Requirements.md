@@ -36,8 +36,8 @@ CAP developers will review and sign-off on code to ensure it adheres to well-est
 - [Template tags][33] should be used wherever possible and templates must fit in the [template hierarchy][34].
 - Standard [post types][35] should be used with [post formats][36] for customization; **custom post types must be approved by CAP developers**.
 - Post organization should adhere to [standard taxonomies][37] plus the Person taxonomy implemented by the CAP Bylines Plugin. Custom taxonomies should be preferred over custom fields in postmeta.
-- Create stylesheets with Sass, optionally augmented with [Bootstrap 4][38], [Bourbon][39], and/or [Neat][40], and compile them with [Grunt][41] or [Gulp][42]. **We do not support any other preprocessors or frameworks.**
-- [Editor-style.css][43] should be implemented, at minimum, to replicate front-end typographic styling.
+- Create stylesheets with [Sass][38], optionally augmented with [Bootstrap 4][39], [Bourbon][40], and/or [Neat][41], and compile them with [Grunt][42] or [Gulp][43]. **We do not support any other preprocessors or frameworks.**
+- [Editor-style.css][44] should be implemented, at minimum, to replicate front-end typographic styling.
 
 [0]:https://github.com/amprog
 [1]:https://developers.facebook.com/docs/plugins/comments
@@ -77,9 +77,10 @@ CAP developers will review and sign-off on code to ensure it adheres to well-est
 [35]:https://developer.wordpress.org/themes/basics/post-types/
 [36]:https://developer.wordpress.org/themes/functionality/post-formats/
 [37]:https://developer.wordpress.org/themes/basics/categories-tags-custom-taxonomies/
-[38]:http://v4-alpha.getbootstrap.com/
-[39]:http://bourbon.io/
-[40]:http://neat.bourbon.io/
-[41]:http://gruntjs.com/
-[42]:http://gulpjs.com/
-[43]:https://codex.wordpress.org/Editor_Style
+[38]:http://sass-lang.com/
+[39]:http://v4-alpha.getbootstrap.com/
+[40]:http://bourbon.io/
+[41]:http://neat.bourbon.io/
+[42]:http://gruntjs.com/
+[43]:http://gulpjs.com/
+[44]:https://codex.wordpress.org/Editor_Style
