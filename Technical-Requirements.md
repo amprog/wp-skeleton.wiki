@@ -39,7 +39,7 @@ CAP developers will review and sign-off on code to ensure it adheres to well-est
 - [Template tags][temptags] should be used wherever possible and templates must fit in the [template hierarchy][hierarchy].
 - Standard [post types][types] should be used with [post formats][formats] for customization; **custom post types must be approved by CAP developers**.
 - Post organization should adhere to [standard taxonomies][taxonomies] plus the Person taxonomy implemented by the CAP Bylines Plugin. Custom taxonomies should be preferred over custom fields in postmeta.
-- Create stylesheets with [Sass][38], optionally augmented with [Bootstrap 4][bootstrap], [Bourbon][bourbon], and/or [Neat][neat], and compile them with [Grunt][grunt] or [Gulp][gulp]. **We do not support any other preprocessors or frameworks.**
+- Create stylesheets with [Sass][sass], optionally augmented with [Bootstrap 4][bootstrap], [Bourbon][bourbon], and/or [Neat][neat], and compile them with [Grunt][grunt] or [Gulp][gulp]. **We do not support any other preprocessors or frameworks.**
 - [Editor-style.css][editor] should be implemented, at minimum, to replicate front-end typographic styling.
 
 [amprog]:https://github.com/amprog
